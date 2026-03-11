@@ -1,0 +1,11 @@
+[project]
+name = "k8smap"
+version = "0.1.0"
+description = "k8smap — Kubernetes ConfigMap"
+authors = [
+    { name = "Ozcan Yarimdunya", email = "ozcanyd@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "kr8s>=0.20.15",
+]
